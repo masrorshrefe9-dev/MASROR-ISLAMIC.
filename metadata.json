@@ -1,0 +1,6 @@
+{
+  "name": "نوورا رەمەزانێ",
+  "description": "ئەپڵیکەیشنەکا ئیسلامی یا گشتگیر ب زمانێ کوردی (بادینی) بۆ دەمێن بانگا، ئمساکیا رەمەزانێ، ئاگەهدارکرن، قورئان، ئەذکار، تەسبیح، قبلانما و زەکات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

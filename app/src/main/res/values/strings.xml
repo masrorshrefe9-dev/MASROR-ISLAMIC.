@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">نوورا رەمەزانێ</string>
+    <string name="notification_channel_prayer_name">ئاگەهدارکرنا دەمێن بانگا</string>
+    <string name="notification_channel_prayer_desc">ئاگەهدارکرنا نڤێژێن رۆژانە و پاشێڤ و فتارێ</string>
+    <string name="notification_channel_ramadan_name">ئاگەهدارکرنێن رەمەزانێ</string>
+    <string name="notification_channel_ramadan_desc">بیرئینانا پاشێڤ و فتارێ و خێرێن رۆژانە</string>
+</resources>
